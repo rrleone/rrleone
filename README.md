@@ -152,7 +152,7 @@ Insights e apoio à decisão
 
 ## Contato
 
-- **Site:** [renatoleone.com.br](https://renatoleone.com.br)
+- **Site:** [renatoleone.com.br](https://www.renatoleone.com.br)
 - **GitHub:** [github.com/rrleone](https://github.com/rrleone)
 
 ---
