@@ -83,6 +83,21 @@ Os projetos são proprietários. Este perfil apresenta suas finalidades e capaci
 
 ---
 
+## Projetos de Análise de Dados e Business Intelligence
+
+Seleção de projetos que representam diferentes domínios de negócio, com um projeto de destaque por área.
+
+| Área de negócio | Projeto | Foco da análise |
+|---|---|---|
+| **Financeira** | **FinVERTEX Analytics** | Fluxo de caixa, lançamentos financeiros, orçamento e acompanhamento financeiro. |
+| **Recursos Humanos** | **People Analytics RH** | Indicadores de RH, gestão de pessoas e análise de colaboradores. |
+| **E-commerce** | **Olist E-commerce** | Vendas, clientes, pagamentos, entregas e desempenho operacional do comércio eletrônico. |
+| **Clientes / CRM** | **Customer Churn** | Retenção, cancelamento e comportamento de clientes. |
+
+A seleção mantém um projeto por área, destacando a aplicação de análise de dados em diferentes contextos de negócio.
+
+---
+
 ## Engenharia de Dados e ciclo de dados
 
 Minha abordagem considera o ciclo completo de preparação e utilização dos dados:
