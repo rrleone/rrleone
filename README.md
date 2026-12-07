@@ -119,7 +119,7 @@ flowchart LR
 
 - 🌐 [renatoleone.com.br](https://www.renatoleone.com.br)
 - 💼 [LinkedIn](https://www.linkedin.com/in/rrleone)
-- ✉️ [SEU-EMAIL](mailto:rleone@renatoleone.com.br)
+- ✉️ [E-mail](mailto:rleone@renatoleone.com.br)
 
 ---
 
