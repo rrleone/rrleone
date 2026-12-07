@@ -72,7 +72,10 @@ Avalia a confiabilidade dos dados e apoia a identificação e o tratamento de pr
 
 [![Assistir à apresentação do Data Quality Agent V2](docs/images/data-quality-agent.png)](https://drive.google.com/file/d/1VX3RV425HV8tng-hXs8PsNT8Y8GWpET3/view?usp=drive_link)
 
-▶️ [Assistir à apresentação (filme)](https://drive.google.com/file/d/1VX3RV425HV8tng-hXs8PsNT8Y8GWpET3/view?usp=drive_link)
+🖼️ [Visualizar imagens do Data Quality Agent V2](LINK_DA_GALERIA_DQA)
+
+▶️ [Assistir à apresentação institucional (filme)](https://drive.google.com/file/d/1VX3RV425HV8tng-hXs8PsNT8Y8GWpET3/view?usp=drive_link)
+
 
 ### 💬 Data Intelligence Agent
 **Agente de IA para análise de dados em linguagem natural.**
@@ -86,7 +89,10 @@ Transforma perguntas de negócio em consultas SQL validadas e devolve os resulta
 
 [![Assistir à apresentação do Data Intelligence Agent](docs/images/data-intelligence-agent.png)](https://drive.google.com/file/d/1SQ-MrLiSQcp9OO2W-V3G-Ce9NzNF4Wf4/view?usp=drive_link)
 
-▶️ [Assistir à apresentação (filme)](https://drive.google.com/file/d/1SQ-MrLiSQcp9OO2W-V3G-Ce9NzNF4Wf4/view?usp=drive_link)
+🖼️ [Visualizar imagens do Data Intelligence Agent](LINK_DA_GALERIA_DIA)
+
+▶️ [Assistir à apresentação institucional (filme)](https://drive.google.com/file/d/1SQ-MrLiSQcp9OO2W-V3G-Ce9NzNF4Wf4/view?usp=drive_link)
+
 
 ### 🔗 Como se complementam (AI Data Ecosystem)
 
