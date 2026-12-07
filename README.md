@@ -6,7 +6,7 @@
 
 Construo soluções de ponta a ponta que levam dados do bruto à decisão: pipelines, qualidade de dados, agentes de IA e dashboards.
 
-[Site](https://www.renatoleone.com.br) · [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL) · [E-mail](mailto:rleone@renatoleone.com.br) · [English version](#english)
+[Site](https://www.renatoleone.com.br) · [LinkedIn](https://www.linkedin.com/in/rrleone) · [E-mail](mailto:rleone@renatoleone.com.br) · [English version](#english)
 
 </div>
 
