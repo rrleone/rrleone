@@ -25,7 +25,7 @@ Construo soluções de ponta a ponta que levam dados do bruto à decisão: pipel
 <div align="center">
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
@@ -36,10 +36,7 @@ Construo soluções de ponta a ponta que levam dados do bruto à decisão: pipel
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="DAX"/>
 <img src="https://img.shields.io/badge/Power%20Query-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power Query"/>
-<img src="https://img.shields.io/badge/Looker-4285F4?style=flat-square&logo=looker&logoColor=white" alt="Looker"/>
-<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-<!-- TODO: adicione aqui o provedor/framework de LLM que você usa nos agentes -->
 
 </div>
 
@@ -71,9 +68,6 @@ Avalia a confiabilidade dos dados e apoia a identificação e o tratamento de pr
 - **Remediação assistida** com aprovação humana
 - **Rastreabilidade:** histórico de execuções e evidências para auditoria
 
-<!-- TODO: adicione um screenshot ou GIF (sem dados sensíveis) -->
-<!-- ![Data Quality Agent V2](docs/data-quality-agent.png) -->
-
 ### 💬 Data Intelligence Agent
 **Agente de IA para análise de dados em linguagem natural.**
 
@@ -83,9 +77,6 @@ Transforma perguntas de negócio em consultas SQL validadas e devolve os resulta
 - **Fontes:** PostgreSQL ou CSV externo, com avaliação de estrutura e qualidade
 - **Resultados** em tabelas, indicadores e gráficos, com síntese de insights
 - **Relatórios** em PDF e JSON, com histórico das análises
-
-<!-- TODO: adicione um screenshot ou GIF (sem dados sensíveis) -->
-<!-- ![Data Intelligence Agent](docs/data-intelligence-agent.png) -->
 
 ### 🔗 Como se complementam (AI Data Ecosystem)
 
@@ -104,14 +95,12 @@ flowchart LR
 
 | Área | Projeto | Foco |
 |---|---|---|
-| 💰 Financeira | **FinVERTEX Analytics** | Fluxo de caixa, lançamentos, orçamento e acompanhamento financeiro |
-| 👥 Recursos Humanos | **People Analytics RH** | Indicadores de RH, gestão de pessoas e análise de colaboradores |
-| 🛒 E-commerce | **Olist E-commerce** | Vendas, clientes, pagamentos, entregas e desempenho operacional |
-| 🔁 CRM | **Customer Churn** | Retenção, cancelamento e comportamento de clientes |
+| 💰 Financeira | [**FinVERTEX Analytics**](https://www.renatoleone.com.br/finvertex-analytics-galeria) | Fluxo de caixa, lançamentos, orçamento e acompanhamento financeiro |
+| 👥 Recursos Humanos | [**People Analytics RH**](https://sites.google.com/view/renatoleone/people-analytics-rh-galeria-do-projeto) | Indicadores de RH, gestão de pessoas e análise de colaboradores |
+| 🛒 E-commerce | [**Olist E-commerce**](https://sites.google.com/view/renatoleone/olist-ecommerce-analytics-galeria-do-projeto) | Vendas, clientes, pagamentos, entregas e desempenho operacional |
+| 🧺 Varejo | [**Market Basket Analysis**](https://sites.google.com/view/renatoleone/market-basket-analysis-galeria) | Padrões de compra e associações entre produtos |
 
-<!-- TODO: linke cada projeto (repositório, dashboard publicado ou case no site), ex.:
-| 💰 Financeira | [**FinVERTEX Analytics**](URL) | ... |
--->
+👉 Galeria completa de cada projeto em **[renatoleone.com.br](https://www.renatoleone.com.br)**.
 
 ---
 
@@ -126,4 +115,13 @@ flowchart LR
 <a id="english"></a>
 ## 🇬🇧 English
 
-**Data Engineering & AI · AI Agents · Analytics & BI.** I build end-to-end data solutions: pipelines, data quality, AI agents and BI dashboards. My main projects are the **Data Quality Agent V2** (profiling, multidimensional validation, human-approved remediation, audit trail) and the **Data Intelligence Agent** (natural language to validated SQL, charts, insights and reports). Both are proprietary, so source code is not public. Get in touch via [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL) or [my website](https://www.renatoleone.com.br).
+**Data Engineering & AI · AI Agents · Analytics & BI**
+
+I build end-to-end data solutions: pipelines, data quality, AI agents and BI dashboards.
+
+- **Data Quality Agent V2:** profiling, multidimensional validation, human-approved remediation and audit trail.
+- **Data Intelligence Agent:** natural language to validated SQL, with charts, insights and reports.
+
+Both projects are proprietary, so the source code is not public.
+
+Get in touch: [LinkedIn](https://www.linkedin.com/in/rrleone) · [Website](https://www.renatoleone.com.br)
