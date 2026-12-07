@@ -70,9 +70,7 @@ Avalia a confiabilidade dos dados e apoia a identificação e o tratamento de pr
 - **Rastreabilidade:** histórico de execuções e evidências para auditoria
 - **Validação:** suíte automatizada com 351 testes aprovados e execução de homologação com 10 tabelas e 104.550 registros analisados
 
-[![Assistir à apresentação do Data Quality Agent V2](docs/images/data-quality-agent.png)](https://drive.google.com/file/d/1VX3RV425HV8tng-hXs8PsNT8Y8GWpET3/view?usp=drive_link)
-
-🖼️ [Visualizar imagens do Data Quality Agent V2](LINK_DA_GALERIA_DQA)
+🖼️ [Visualizar galeria de imagens do Data Quality Agent V2](https://github.com/rrleone/rrleone/tree/main/docs/images/data-quality-agent)
 
 ▶️ [Assistir à apresentação institucional (filme)](https://drive.google.com/file/d/1VX3RV425HV8tng-hXs8PsNT8Y8GWpET3/view?usp=drive_link)
 
@@ -87,9 +85,7 @@ Transforma perguntas de negócio em consultas SQL validadas e devolve os resulta
 - **Resultados** em tabelas, indicadores e gráficos, com síntese de insights
 - **Relatórios** em PDF e JSON, com histórico das análises
 
-[![Assistir à apresentação do Data Intelligence Agent](docs/images/data-intelligence-agent.png)](https://drive.google.com/file/d/1SQ-MrLiSQcp9OO2W-V3G-Ce9NzNF4Wf4/view?usp=drive_link)
-
-🖼️ [Visualizar imagens do Data Intelligence Agent](LINK_DA_GALERIA_DIA)
+🖼️ [Visualizar galeria de imagens do Data Intelligence Agent](https://github.com/rrleone/rrleone/tree/main/docs/images/data-intelligence-agent)
 
 ▶️ [Assistir à apresentação institucional (filme)](https://drive.google.com/file/d/1SQ-MrLiSQcp9OO2W-V3G-Ce9NzNF4Wf4/view?usp=drive_link)
 
