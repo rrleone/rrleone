@@ -31,6 +31,7 @@ Construo soluções de ponta a ponta que levam dados do bruto à decisão: pipel
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
 <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
 <img src="https://img.shields.io/badge/SQLGlot-34495E?style=flat-square" alt="SQLGlot"/>
+<img src="https://img.shields.io/badge/Groq%20LLM-F55036?style=flat-square" alt="Groq LLM"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
 <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
@@ -67,6 +68,11 @@ Avalia a confiabilidade dos dados e apoia a identificação e o tratamento de pr
 - **Validação multidimensional:** completude, unicidade, validade, consistência e integridade referencial
 - **Remediação assistida** com aprovação humana
 - **Rastreabilidade:** histórico de execuções e evidências para auditoria
+- **Validação:** suíte automatizada com 351 testes aprovados e execução de homologação com 10 tabelas e 104.550 registros analisados
+
+[![Assistir à apresentação do Data Quality Agent V2](docs/images/data-quality-agent.png)](https://drive.google.com/file/d/1VX3RV425HV8tng-hXs8PsNT8Y8GWpET3/view?usp=drive_link)
+
+▶️ [Assistir à apresentação (filme)](https://drive.google.com/file/d/1VX3RV425HV8tng-hXs8PsNT8Y8GWpET3/view?usp=drive_link)
 
 ### 💬 Data Intelligence Agent
 **Agente de IA para análise de dados em linguagem natural.**
@@ -77,6 +83,10 @@ Transforma perguntas de negócio em consultas SQL validadas e devolve os resulta
 - **Fontes:** PostgreSQL ou CSV externo, com avaliação de estrutura e qualidade
 - **Resultados** em tabelas, indicadores e gráficos, com síntese de insights
 - **Relatórios** em PDF e JSON, com histórico das análises
+
+[![Assistir à apresentação do Data Intelligence Agent](docs/images/data-intelligence-agent.png)](https://drive.google.com/file/d/1SQ-MrLiSQcp9OO2W-V3G-Ce9NzNF4Wf4/view?usp=drive_link)
+
+▶️ [Assistir à apresentação (filme)](https://drive.google.com/file/d/1SQ-MrLiSQcp9OO2W-V3G-Ce9NzNF4Wf4/view?usp=drive_link)
 
 ### 🔗 Como se complementam (AI Data Ecosystem)
 
