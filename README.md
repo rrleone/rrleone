@@ -60,6 +60,8 @@ Analista de Dados e BI com mais de 25 anos de carreira entre docência técnica 
 ## IA aplicada a dados
 
 > Projetos autorais e proprietários: apresento finalidades e capacidades, sem código-fonte, regras internas, prompts ou algoritmos.
+>
+> Os projetos utilizam dados públicos ou fictícios, adotados para fins de demonstração. Os números apresentados refletem essas bases e não representam resultados de nenhuma empresa em que atuei.
 
 ### 🛡️ DQA · Data Quality Agent V2 (Agente de Qualidade de Dados)
 **Avalia a qualidade das bases e propõe correções com aprovação humana.**
@@ -103,7 +105,9 @@ flowchart LR
 
 ## Projetos de BI e Analytics
 
-Projetos de ponta a ponta, da preparação dos dados aos dashboards, com dados públicos ou fictícios para fins de demonstração.
+Projetos de ponta a ponta, da preparação dos dados aos dashboards.
+
+> Os projetos utilizam dados públicos ou fictícios, adotados para fins de demonstração. Os números apresentados refletem essas bases e não representam resultados de nenhuma empresa em que atuei.
 
 | Área | Projeto | Foco | Links |
 |---|---|---|---|
@@ -137,6 +141,6 @@ From raw data to decisions: SQL, dashboards and AI agents that make information 
 - **DIA · Data Intelligence Agent:** natural language to validated SQL, with charts, insights and reports.
 - **BI & Analytics:** Olist E-commerce, Customer Churn, Market Basket, FinVertex and People Analytics.
 
-Both AI agents are proprietary, so the source code is not public.
+Both AI agents are proprietary, so the source code is not public. All projects use public or fictitious data for demonstration purposes; the figures shown reflect those datasets and do not represent results from any company I have worked for.
 
 Get in touch: [LinkedIn](https://www.linkedin.com/in/rrleone) · [Website](https://www.renatoleone.com.br) · [Email](mailto:rleone@renatoleone.com.br)
