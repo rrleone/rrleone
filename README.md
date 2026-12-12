@@ -16,9 +16,9 @@
 
 Analista de Dados e BI com mais de 25 anos de carreira entre docência técnica (SENAI-SP) e gestão de contas, clientes e projetos. Pós-graduado em Ciência de Dados e Inteligência Artificial. Construo projetos de ponta a ponta com SQL, Python, PostgreSQL e Power BI, além de agentes de IA voltados à qualidade dos dados e à análise em linguagem natural.
 
-- 🎯 Busco oportunidades como **Analista de Dados ou BI**, e estou aberto a **Engenharia de Dados, Data Quality e IA aplicada**
-- 🤖 Em foco agora: **agentes de IA** para qualidade de dados e Text-to-SQL, com remediação assistida (human-in-the-loop)
-- 💬 Converse comigo sobre: qualidade de dados, Power BI, Text-to-SQL e IA aplicada a dados e BI
+**Objetivo:** atuar como Analista de Dados ou BI, com abertura para Engenharia de Dados, Data Quality e IA aplicada.
+
+**Foco atual:** agentes de IA para qualidade de dados e Text-to-SQL, com remediação assistida e aprovação humana.
 
 ---
 
@@ -63,7 +63,7 @@ Analista de Dados e BI com mais de 25 anos de carreira entre docência técnica 
 >
 > Os projetos utilizam dados públicos ou fictícios, adotados para fins de demonstração. Os números apresentados refletem essas bases e não representam resultados de nenhuma empresa em que atuei.
 
-### 🛡️ DQA · Data Quality Agent V2 (Agente de Qualidade de Dados)
+### DQA · Data Quality Agent V2 (Agente de Qualidade de Dados)
 **Avalia a qualidade das bases e propõe correções com aprovação humana.**
 
 Identifica e trata problemas de qualidade antes que cheguem às análises e aos processos de negócio.
@@ -75,9 +75,9 @@ Identifica e trata problemas de qualidade antes que cheguem às análises e aos 
 - **Rastreabilidade:** histórico de execuções e evidências para auditoria
 - **Validação:** 351 testes automatizados aprovados; homologação com 10 tabelas e 104.550 registros analisados
 
-🖼️ [Galeria de imagens](https://github.com/rrleone/rrleone/tree/main/docs/images/data-quality-agent) · ▶️ [Apresentação (filme)](https://drive.google.com/file/d/1VX3RV425HV8tng-hXs8PsNT8Y8GWpET3/view?usp=drive_link) · 🧩 [Versão pública V1 (código aberto)](https://github.com/rrleone/Agente_IA_DataQuality_Groq)
+[Galeria de imagens](https://github.com/rrleone/rrleone/tree/main/docs/images/data-quality-agent) · [Apresentação (filme)](https://drive.google.com/file/d/1VX3RV425HV8tng-hXs8PsNT8Y8GWpET3/view?usp=drive_link) · [Versão pública V1 (código aberto)](https://github.com/rrleone/Data-Quality-Agent-V1)
 
-### 💬 DIA · Data Intelligence Agent (Agente de Inteligência de Dados)
+### DIA · Data Intelligence Agent (Agente de Inteligência de Dados)
 **Transforma perguntas em linguagem natural em consultas SQL validadas.**
 
 Reduz a barreira técnica para explorar dados e devolve respostas claras para o negócio.
@@ -88,9 +88,9 @@ Reduz a barreira técnica para explorar dados e devolve respostas claras para o 
 - **Relatórios** em PDF e JSON, com histórico das análises
 - **Interface** em Streamlit
 
-🖼️ [Galeria de imagens](https://github.com/rrleone/rrleone/tree/main/docs/images/data-intelligence-agent) · ▶️ [Apresentação (filme)](https://drive.google.com/file/d/1SQ-MrLiSQcp9OO2W-V3G-Ce9NzNF4Wf4/view?usp=drive_link)
+[Galeria de imagens](https://github.com/rrleone/rrleone/tree/main/docs/images/data-intelligence-agent) · [Apresentação (filme)](https://drive.google.com/file/d/1SQ-MrLiSQcp9OO2W-V3G-Ce9NzNF4Wf4/view?usp=drive_link)
 
-### 🔗 Como se complementam
+### Como se complementam
 
 ```mermaid
 flowchart LR
@@ -111,34 +111,34 @@ Projetos de ponta a ponta, da preparação dos dados aos dashboards.
 
 | Área | Projeto | Foco | Links |
 |---|---|---|---|
-| 🛒 E-commerce | **Olist E-commerce Analytics** | Vendas, logística, avaliações e clientes recorrentes (SQL, PostgreSQL, Power BI) | [Galeria](https://www.renatoleone.com.br/olist-ecommerce-analytics-galeria-do-projeto) · [Repositório](https://github.com/rrleone/Olist_Ecommerce_Analytics) |
-| 📉 Clientes | **Customer Churn Analytics** | Churn e segmentação de clientes; regressão logística com ROC-AUC de 0,84 (Python, Power BI) | [Repositório](https://github.com/rrleone/Customer_Churn_Analytics) |
-| 🧺 Varejo | **Market Basket Analysis** | Regras de associação (Apriori), recompra e cross-selling (Python) | [Galeria](https://www.renatoleone.com.br/market-basket-analysis-galeria) · [Repositório](https://github.com/rrleone/Market_Basket_Analysis) |
-| 💰 Finanças | **FinVERTEX Analytics** | Receitas, despesas, contas a pagar e receber, fluxo de caixa e orçado vs. realizado | [Galeria](https://www.renatoleone.com.br/finvertex-analytics-galeria) · [Repositório](https://github.com/rrleone/FinVERTEX_Analytics) |
-| 👥 RH | **People Analytics RH** | Indicadores de RH e planejamento da força de trabalho | [Galeria](https://www.renatoleone.com.br/people-analytics-rh-galeria-do-projeto) · [Repositório](https://github.com/rrleone/People_Analytics_RH) |
+| E-commerce | **Olist E-commerce Analytics** | Vendas, logística, avaliações e clientes recorrentes (SQL, PostgreSQL, Power BI) | [Galeria](https://www.renatoleone.com.br/olist-ecommerce-analytics-galeria-do-projeto) · [Repositório](https://github.com/rrleone/Olist_Ecommerce_Analytics) |
+| Clientes | **Customer Churn Analytics** | Churn e segmentação de clientes; regressão logística com ROC-AUC de 0,84 (Python, Power BI) | [Repositório](https://github.com/rrleone/Customer_Churn_Analytics) |
+| Varejo | **Market Basket Analysis** | Regras de associação (Apriori), recompra e cross-selling (Python) | [Galeria](https://www.renatoleone.com.br/market-basket-analysis-galeria) · [Repositório](https://github.com/rrleone/Market_Basket_Analysis) |
+| Finanças | **FinVERTEX Analytics** | Receitas, despesas, contas a pagar e receber, fluxo de caixa e orçado vs. realizado | [Galeria](https://www.renatoleone.com.br/finvertex-analytics-galeria) · [Repositório](https://github.com/rrleone/FinVERTEX_Analytics) |
+| RH | **People Analytics RH** | Indicadores de RH e planejamento da força de trabalho | [Galeria](https://www.renatoleone.com.br/people-analytics-rh-galeria-do-projeto) · [Repositório](https://github.com/rrleone/People_Analytics_RH) |
 
 ### Outros projetos no GitHub
 
 | Área | Projeto | Foco | Links |
 |---|---|---|---|
-| 🛍️ E-commerce | **NexoCommerce Analytics** | Vendas por canal, categoria e produto, pedidos e entregas, com ETL e validação em Python e quarentena de registros (Python, Power BI, DAX) | [Repositório](https://github.com/rrleone/NexoCommerce_Analytics) |
-| 📊 Comercial | **PrimeCommerce BI** | Faturamento por canal, categoria, vendedor e cliente, com tratamento de qualidade no Power Query (Power BI, DAX) | [Repositório](https://github.com/rrleone/PrimeCommerce_BI) |
+| E-commerce | **NexoCommerce Analytics** | Vendas por canal, categoria e produto, pedidos e entregas, com ETL e validação em Python e quarentena de registros (Python, Power BI, DAX) | [Repositório](https://github.com/rrleone/NexoCommerce_Analytics) |
+| Comercial | **PrimeCommerce BI** | Faturamento por canal, categoria, vendedor e cliente, com tratamento de qualidade no Power Query (Power BI, DAX) | [Repositório](https://github.com/rrleone/PrimeCommerce_BI) |
 
-👉 Galerias dos projetos em **[renatoleone.com.br/projetos](https://www.renatoleone.com.br/projetos)**.
+Galerias dos projetos em **[renatoleone.com.br/projetos](https://www.renatoleone.com.br/projetos)**.
 
 ---
 
 ## Contato
 
-- 🌐 [renatoleone.com.br](https://www.renatoleone.com.br)
-- 💼 [LinkedIn](https://www.linkedin.com/in/rrleone)
-- 📄 [Currículo (PDF)](https://drive.google.com/file/d/1W8XVD_HOJzfzwnhf5cVOLK6sy-A33mQ4/view?usp=sharing)
-- ✉️ [rleone@renatoleone.com.br](mailto:rleone@renatoleone.com.br)
+- **Site:** [renatoleone.com.br](https://www.renatoleone.com.br)
+- **LinkedIn:** [linkedin.com/in/rrleone](https://www.linkedin.com/in/rrleone)
+- **Currículo:** [PDF](https://drive.google.com/file/d/1W8XVD_HOJzfzwnhf5cVOLK6sy-A33mQ4/view?usp=sharing)
+- **E-mail:** [rleone@renatoleone.com.br](mailto:rleone@renatoleone.com.br)
 
 ---
 
 <a id="english"></a>
-## 🇬🇧 English
+## English
 
 **Data & BI Analyst · AI applied to data** · São Paulo, Brazil
 
