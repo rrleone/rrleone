@@ -112,7 +112,7 @@ Projetos de ponta a ponta, da preparação dos dados aos dashboards.
 | Área | Projeto | Foco | Links |
 |---|---|---|---|
 | E-commerce | **Olist E-commerce Analytics** | Vendas, logística, avaliações e clientes recorrentes (SQL, PostgreSQL, Power BI) | [Galeria](https://www.renatoleone.com.br/olist-ecommerce-analytics-galeria-do-projeto) · [Repositório](https://github.com/rrleone/Olist_Ecommerce_Analytics) |
-| Clientes | **Customer Churn Analytics** | Churn e segmentação de clientes; regressão logística com ROC-AUC de 0,84 (Python, Power BI) | [Repositório](https://github.com/rrleone/Customer_Churn_Analytics) |
+| Clientes | **Customer Churn Analytics** | Churn e segmentação de clientes; regressão logística com ROC-AUC de 0,84 (Python, Power BI) | [Galeria](https://www.renatoleone.com.br/customer-churn-analytics-galeria) · [Repositório](https://github.com/rrleone/Customer_Churn_Analytics) |
 | Varejo | **Market Basket Analysis** | Regras de associação (Apriori), recompra e cross-selling (Python) | [Galeria](https://www.renatoleone.com.br/market-basket-analysis-galeria) · [Repositório](https://github.com/rrleone/Market_Basket_Analysis) |
 | Finanças | **FinVERTEX Analytics** | Receitas, despesas, contas a pagar e receber, fluxo de caixa e orçado vs. realizado | [Galeria](https://www.renatoleone.com.br/finvertex-analytics-galeria) · [Repositório](https://github.com/rrleone/FinVERTEX_Analytics) |
 | RH | **People Analytics RH** | Indicadores de RH e planejamento da força de trabalho | [Galeria](https://www.renatoleone.com.br/people-analytics-rh-galeria-do-projeto) · [Repositório](https://github.com/rrleone/People_Analytics_RH) |
